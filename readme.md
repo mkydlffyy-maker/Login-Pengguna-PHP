@@ -15,4 +15,14 @@ Data dari form dikirim menggunakan metode POST ke `proses.php`, kemudian divalid
 - CSS
 - OOP (Object-Oriented Programming)
 
+## ScreenShot
+### Menu Login
+<img width="1905" height="976" alt="image" src="https://github.com/user-attachments/assets/ef390ba5-98ed-45e4-b373-e04dd03a6f2a" />
+
+### Login berhasil
+<img width="1907" height="975" alt="image" src="https://github.com/user-attachments/assets/b5f36ef7-28d0-408c-be4b-65755f5be8d6" />
+
+### Login gagal
+<img width="1907" height="977" alt="image" src="https://github.com/user-attachments/assets/b9dc23e3-cabd-4879-8b9c-f1b16f232d1f" />
+
 
